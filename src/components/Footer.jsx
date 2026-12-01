@@ -1,4 +1,5 @@
   import React from 'react';
+  import { Link } from 'react-router-dom';
 
   export default function Footer({ onOpenDemo }) {
     return (
@@ -10,9 +11,11 @@
             
             {/* Left: Large Welcome Arch Emblem */}
             <div className="col-span-2 md:col-span-5">
-              <div className="w-14 h-16 rounded-t-full border-4 border-white flex items-center justify-center p-2">
-                <div className="w-6 h-8 rounded-t-full border-4 border-white" />
-              </div>
+              <Link to="/" className="inline-block" aria-label="Welcome Home">
+                <div className="w-14 h-16 rounded-t-full border-4 border-white flex items-center justify-center p-2">
+                  <div className="w-6 h-8 rounded-t-full border-4 border-white" />
+                </div>
+              </Link>
             </div>
 
             {/* Product Column */}
@@ -22,14 +25,14 @@
               </h4>
               <ul className="space-y-2 text-xs sm:text-sm text-white/80">
                 <li>
-                  <a href="#features" className="hover:text-white transition-colors">
+                  <Link to="/#features" className="hover:text-white transition-colors">
                     Features
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#pricing" className="hover:text-white transition-colors">
+                  <Link to="/pricing" className="hover:text-white transition-colors">
                     Pricing
-                  </a>
+                  </Link>
                 </li>
                 <li>
                   <button onClick={onOpenDemo} className="hover:text-white transition-colors text-left">
@@ -46,14 +49,14 @@
               </h4>
               <ul className="space-y-2 text-xs sm:text-sm text-white/80">
                 <li>
-                  <a href="#events" className="hover:text-white transition-colors">
+                  <Link to="/#events" className="hover:text-white transition-colors">
                     Events
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#blog" className="hover:text-white transition-colors">
+                  <Link to="/#blog" className="hover:text-white transition-colors">
                     Blog
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -65,14 +68,14 @@
               </h4>
               <ul className="space-y-2 text-xs sm:text-sm text-white/80">
                 <li>
-                  <a href="#about" className="hover:text-white transition-colors">
+                  <Link to="/about" className="hover:text-white transition-colors">
                     About us
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#contact" className="hover:text-white transition-colors">
+                  <Link to="/support" className="hover:text-white transition-colors">
                     Contact us
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

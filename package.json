@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:all": "node server/dev-all.js",
     "server": "node server/server.js",
     "start": "node server/server.js",
     "db": "\"C:\\Program Files\\MongoDB\\Server\\8.2\\bin\\mongod.exe\" --dbpath server/data/db --port 27017",
